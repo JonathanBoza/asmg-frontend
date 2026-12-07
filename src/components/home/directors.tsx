@@ -117,8 +117,9 @@ export function Directors() {
             <Image
               key={selectedProfile.id}
               alt={selectedProfile.imageAlt}
-              className="object-cover object-center motion-safe:animate-in motion-safe:fade-in motion-safe:duration-300"
+              className="president-image motion-safe:animate-in motion-safe:fade-in motion-safe:duration-300"
               fill
+              quality={100}
               sizes="(min-width: 1280px) 363px, (min-width: 768px) 33vw, calc(100vw - 112px)"
               src={selectedProfile.image}
             />

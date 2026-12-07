@@ -7,6 +7,9 @@ const nextConfig: NextConfig = {
   experimental: {
     turbopackPluginRuntimeStrategy: "workerThreads",
   },
+  images: {
+    qualities: [75, 100],
+  },
   turbopack: {
     rules: {
       "*.css": {
