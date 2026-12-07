@@ -11,6 +11,10 @@ const inter = Inter({
 export const metadata: Metadata = {
   title: "ASMG | Associação dos Surdos de Minas Gerais",
   description: "Associação dos Surdos de Minas Gerais.",
+  icons: {
+    icon: { url: "/assets/img/favicon/favicon.svg", type: "image/svg+xml" },
+    apple: "/assets/img/favicon/apple-touch-icon.png",
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
