@@ -61,7 +61,7 @@ export function PurposeHighlights() {
         </div>
 
         <div className="mt-10 grid overflow-hidden rounded-2xl bg-[var(--asmg-gray)] shadow-[0_24px_60px_-40px_rgba(0,38,108,0.35)] lg:grid-cols-2">
-          <article className="relative flex min-h-72 flex-col justify-between overflow-hidden bg-[var(--asmg-navy)] p-7 text-white sm:p-9 lg:row-span-2 lg:min-h-[31rem] lg:p-12">
+          <article className="relative flex min-h-72 flex-col items-center overflow-hidden bg-[var(--asmg-navy)] p-7 text-center text-white sm:p-9 lg:row-span-2 lg:min-h-[31rem] lg:p-12">
             <div
               aria-hidden="true"
               className="absolute -right-20 -bottom-24 size-72 rounded-full border border-white/10"
@@ -69,22 +69,31 @@ export function PurposeHighlights() {
             <div className="relative flex size-12 items-center justify-center rounded-xl bg-[var(--asmg-yellow)] text-[var(--asmg-navy)]">
               <Target aria-hidden="true" className="size-6" strokeWidth={2} />
             </div>
-            <div className="relative mt-16 max-w-lg lg:mt-auto">
-              <h3 className="text-2xl font-bold tracking-[-0.02em] sm:text-3xl">
-                Missão
-              </h3>
-              <p className="mt-4 text-base leading-relaxed text-white/85 sm:text-lg">
+            <h3 className="relative mt-4 text-2xl font-bold tracking-[-0.02em] sm:text-3xl">
+              Missão
+            </h3>
+            <div className="relative mt-8 aspect-video w-full max-w-lg overflow-hidden rounded-xl border border-white/50 bg-black/20 shadow-[0_18px_40px_-28px_rgba(0,0,0,0.75)]">
+              <iframe
+                allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share"
+                allowFullScreen
+                className="absolute inset-0 size-full border-0"
+                src="https://player.vimeo.com/video/1073522127?title=0&byline=0&portrait=0"
+                title="Vídeo institucional da missão da ASMG"
+              />
+            </div>
+            <div className="relative mt-6 max-w-lg">
+              <p className="text-base leading-relaxed text-white/85 sm:text-lg">
                 Promover a inclusão social através de atendimento especializado e
                 ações afirmativas para pessoas com deficiência auditiva.
               </p>
             </div>
           </article>
 
-          <article className="grid gap-6 border-b border-[var(--asmg-blue)]/10 p-7 sm:grid-cols-[auto_1fr] sm:p-9 lg:p-10">
+          <article className="flex flex-col items-center justify-center border-b border-[var(--asmg-blue)]/10 p-7 text-center sm:p-9 lg:p-10">
             <div className="flex size-11 items-center justify-center rounded-xl bg-[var(--asmg-blue)]/10 text-[var(--asmg-blue)]">
               <Eye aria-hidden="true" className="size-5" />
             </div>
-            <div>
+            <div className="mt-4 max-w-md">
               <h3 className="text-xl font-bold tracking-[-0.02em] text-[var(--asmg-navy)] sm:text-2xl">
                 Visão
               </h3>
@@ -95,11 +104,11 @@ export function PurposeHighlights() {
             </div>
           </article>
 
-          <article className="grid gap-6 p-7 sm:grid-cols-[auto_1fr] sm:p-9 lg:p-10">
+          <article className="flex flex-col items-center justify-center p-7 text-center sm:p-9 lg:p-10">
             <div className="flex size-11 items-center justify-center rounded-xl bg-[var(--asmg-yellow)] text-[var(--asmg-navy)]">
               <HeartHandshake aria-hidden="true" className="size-5" />
             </div>
-            <div>
+            <div className="mt-4 max-w-md">
               <h3 className="text-xl font-bold tracking-[-0.02em] text-[var(--asmg-navy)] sm:text-2xl">
                 Valores
               </h3>
