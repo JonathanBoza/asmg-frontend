@@ -89,13 +89,17 @@ export async function Footer() {
       <div className="mx-auto w-full max-w-[80rem] px-6 py-10 sm:px-10 lg:px-24 lg:py-12">
         <nav
           aria-label="Navegação do rodapé"
-          className="grid gap-x-10 gap-y-10 sm:grid-cols-2 lg:grid-cols-4"
+          className="grid gap-x-12 gap-y-10 sm:grid-cols-2 lg:flex lg:items-start lg:justify-between lg:gap-8"
         >
           {footerSections.map((section) => {
             const Icon = section.icon;
 
             return (
-              <section key={section.id} aria-labelledby={`footer-${section.id}`}>
+              <section
+                key={section.id}
+                aria-labelledby={`footer-${section.id}`}
+                className="lg:w-max lg:shrink-0"
+              >
                 <div className="flex items-center gap-3 text-[var(--asmg-yellow)]">
                   <Icon aria-hidden="true" className="size-[22px] shrink-0" strokeWidth={1.9} />
                   <h2
@@ -114,7 +118,7 @@ export async function Footer() {
             );
           })}
 
-          <section aria-labelledby="footer-contato">
+          <section aria-labelledby="footer-contato" className="lg:w-max lg:shrink-0">
             <div className="flex items-center gap-3 text-[var(--asmg-yellow)]">
               <Mail aria-hidden="true" className="size-[22px] shrink-0" strokeWidth={1.9} />
               <h2 className="text-base font-bold sm:text-lg" id="footer-contato">
