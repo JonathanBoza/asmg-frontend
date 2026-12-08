@@ -43,14 +43,18 @@ export function PurposeHighlights() {
       className="overflow-hidden bg-white py-16 sm:py-20 lg:py-24"
     >
       <div className="mx-auto w-full max-w-[80rem] px-14 sm:px-16 lg:px-24">
-        <div className="max-w-2xl">
+        <div className="w-full text-center">
           <h2
             className="text-3xl leading-tight font-bold tracking-[-0.025em] text-[var(--asmg-navy)] sm:text-4xl"
             id="purpose-title"
           >
             Missão, visão e valores
           </h2>
-          <p className="mt-4 text-base leading-relaxed text-[var(--asmg-text)]/75 sm:text-lg">
+          <div
+            aria-hidden="true"
+            className="mx-auto mt-4 h-1 w-10 rounded-full bg-[var(--asmg-yellow)]"
+          />
+          <p className="mt-5 w-full text-base leading-relaxed text-[var(--asmg-text)]/75 sm:text-lg">
             Os princípios que orientam a atuação da ASMG e fortalecem nosso
             compromisso com a comunidade surda mineira.
           </p>
@@ -63,15 +67,15 @@ export function PurposeHighlights() {
               className="absolute -right-20 -bottom-24 size-72 rounded-full border border-white/10"
             />
             <div className="relative flex size-12 items-center justify-center rounded-xl bg-[var(--asmg-yellow)] text-[var(--asmg-navy)]">
-              <Target className="size-6" strokeWidth={2} />
+              <Target aria-hidden="true" className="size-6" strokeWidth={2} />
             </div>
             <div className="relative mt-16 max-w-lg lg:mt-auto">
               <h3 className="text-2xl font-bold tracking-[-0.02em] sm:text-3xl">
                 Missão
               </h3>
               <p className="mt-4 text-base leading-relaxed text-white/85 sm:text-lg">
-                Promover a inclusão social através de atendimento especializado
-                e ações afirmativas para pessoas com deficiência auditiva.
+                Promover a inclusão social através de atendimento especializado e
+                ações afirmativas para pessoas com deficiência auditiva.
               </p>
             </div>
           </article>
